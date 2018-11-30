@@ -8,6 +8,7 @@ This will be the model you've loaded or trained either using [Model](https://git
 
 ### `path`
 This represents the list of the exported files of your model. It will depend on your training method:
+
 | Method     | Files                   |
 |------------|-------------------------|
 | TensorFlow | 2 Files: `.pb` & `.txt` |
