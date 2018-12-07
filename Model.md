@@ -26,4 +26,4 @@ Example:
 method = "createml"
 ```
 ## Outputs (`[Neuron - Model]`)
-The `train` function will output Neuron's representation of the trained model. It will be used for other methods such as `export`. It can also be created using `model`
+The `model` function will output Neuron's representation of the trained model. It can be used to `classify` images
